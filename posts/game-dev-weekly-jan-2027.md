@@ -2,7 +2,7 @@
 title: "Game Dev Weekly: AI Integration Debates, Engine Advancements, and Indie Highlights"
 excerpt: "Catch up on the latest industry insights from Tim Sweeney on AI, engine updates for Unreal and OpenMW, and a wave of exciting indie projects shaping 2027."
 date: "2027-01-02T18:26:34.000Z"
-draft: true
+draft: false
 author:
   name: "Hiten"
 slug: "game-dev-weekly-jan-2027"
